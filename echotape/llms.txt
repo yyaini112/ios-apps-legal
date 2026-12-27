@@ -1,0 +1,27 @@
+# EchoTape (iOS)
+
+> 100% offline-first audio shadowing studio, waveform A-B loop player, on-device silence auto-slicer, and spaced-repetition audio review deck built natively with Swift 6, SwiftUI, SwiftData, AVAudioEngine, and StoreKit 2.
+
+## Who It Is For
+- Language learners practicing English, Japanese, Chinese, Spanish, French, Korean, or German via shadowing (シャドーイング / 影子跟读).
+- Exam candidates preparing for TOEFL, IELTS, TOEIC, or JLPT listening & speaking sections during subway commutes or flights.
+- Speakers rehearsing presentations and speeches with local voice recording & comparison.
+
+## Key Offline Capabilities
+- **Audio Library (Tapes)**: Import local MP3, M4A, WAV, or AIFF files or capture Quick Voice Notes. Preloaded on first launch with 2 playable multi-phrase sample tracks (English & Japanese).
+- **On-Device RMS Silence Slicer**: Automatically detects natural breath pauses with configurable Minimum Pause (250–800 ms) and Noise Floor (dB) settings—zero cloud transcription required.
+- **60fps Interactive Waveform & Haptic A-B Loop**: Pinch-to-zoom, horizontal scrub with haptic detents on phrase markers, draggable A & B loop handles, and 0s/1s/2s Auto-Pause response gap between loops.
+- **Pitch-Preserved Speed DSP**: Smooth 0.5x–2.0x speed adjustment using `AVAudioEngine` + `AVAudioUnitTimePitch`.
+- **Dual-Track Shadowing Recorder**: Record user shadowing audio on-device, render a secondary coral waveform below the original track, and play `Orig -> You` alternating comparison loops.
+- **Spaced-Repetition Review Deck**: Bookmark any `[startTime, endTime]` slice with notes and schedule offline reviews via `Again` / `Good` / `Easy` recall ratings stored in SwiftData.
+- **Study Rhythm Insights**: Native Swift Charts weekly shadowing minutes bar chart, 28-day streak heatmap, completed loops, and mastered clips.
+
+## Platform, Languages & Privacy
+- Platform: iOS 18+ (iPhone & iPad)
+- Localizations: English (`en`), Simplified Chinese (`zh-Hans`), Japanese (`ja`)
+- Privacy: 100% offline processing, zero cloud uploads, zero accounts, zero tracking (`NSPrivacyTracking = false`, `NSPrivacyCollectedDataTypes = []`).
+
+## Pricing (App Store / StoreKit 2)
+- **Free Tier**: Up to 3 tracks, manual waveform A-B loop, 0.75x/1.0x/1.25x speed, first 5 auto-slices/track, 1 shadow preview clip, up to 10 review cards.
+- **EchoTape Pro Monthly** (`com.echotape.pro.monthly`): $4.99/month with 7-day free trial.
+- **EchoTape Pro Yearly** (`com.echotape.pro.yearly`): $39.99/year (save 33%) with 7-day free trial.
