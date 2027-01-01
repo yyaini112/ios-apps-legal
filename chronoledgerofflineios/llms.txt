@@ -1,0 +1,9 @@
+# LingoLoop Studio (iOS)
+> 100% offline-first native iOS language listening, A-B repeater, shadowing comparison, dictation & vocabulary studio.
+
+- Core Features: Folder & audio/video library, silence auto-slicing, SRT/LRC bilingual subtitles, Apple on-device Speech auto-subtitles, 0.25x–3.0x pitch-preserved playback, custom repeat count & pause gap, interactive waveform A-B handles, shadowing record & original-vs-you comparison, word-by-word dictation grader, tap-a-word vocabulary book, sleep timer, A-B M4A clip export.
+- Privacy: 100% on-device storage (SwiftData), zero account, zero cloud upload, zero tracking.
+- Languages: English (en-US), Simplified Chinese (zh-Hans), Japanese (ja).
+- Pricing: Free + LingoLoop Pro ($4.99/month or $39.99/year with 7-day free trial via StoreKit 2).
+- Privacy Policy: https://yyaini112.github.io/ios-apps-legal/chronoledgerofflineios/privacy.html
+- Support: https://yyaini112.github.io/ios-apps-legal/chronoledgerofflineios/support.html
